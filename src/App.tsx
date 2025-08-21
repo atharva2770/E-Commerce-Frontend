@@ -14,6 +14,7 @@ import LoginPage from '@/pages/LoginPage';
 import RegisterPage from '@/pages/RegisterPage';
 import ProductListPage from '@/pages/ProductListPage';
 import ProductDetailPage from '@/pages/ProductDetailPage';
+import SearchPage from '@/pages/SearchPage';
 import CartPage from '@/pages/CartPage';
 import CheckoutPage from '@/pages/CheckoutPage';
 import ProfilePage from '@/pages/ProfilePage';
@@ -59,6 +60,7 @@ function App() {
               
               <Route path="products" element={<ProductListPage />} />
               <Route path="products/:id" element={<ProductDetailPage />} />
+              <Route path="search" element={<SearchPage />} />
               
               {/* Protected Routes */}
               <Route path="cart" element={
